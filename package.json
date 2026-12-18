@@ -1,0 +1,20 @@
+{
+  "name": "ship-it",
+  "private": true,
+  "description": "Ship It! Slots. src/game.js is compiled to ES5 (game.js) for older devices.",
+  "scripts": {
+    "build": "node build.mjs",
+    "theme": "node tools/compose-theme.mjs",
+    "icons": "node tools/nav-icons.mjs"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@fontsource/rubik": "~5.3.1",
+    "@resvg/resvg-js": "~2.6.2",
+    "core-js": "^3.40.0",
+    "esbuild": "^0.25.0",
+    "lamejs": "~1.2.1",
+    "opentype.js": "~2.0.2"
+  }
+}
